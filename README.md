@@ -15,8 +15,8 @@
 <td width="50%" valign="top">
 <a href="https://github.com/8533502-dev/worldline-deck"><img src="https://raw.githubusercontent.com/8533502-dev/worldline-deck/main/.github/media/cover.jpg" alt="世界线路演 PPT"></a>
 <h4><a href="https://github.com/8533502-dev/worldline-deck">worldline-deck</a> · 世界线路演 PPT <sup>新</sup></h4>
-写一份 JSON，几秒钟打包成电影感的网页 PPT：背景是实时渲染的 3D 世界，翻页像镜头移动，内容按路演版式排好。<br>
-<a href="https://8533502-dev.github.io/worldline-deck/">▶ 在线看示例</a>
+写一份 JSON，几秒钟打包成网页 PPT。两种风格：电影（实时 3D 世界、镜头移动）和刊物（纸面点阵、墨线分栏），内容按路演版式排好。<br>
+<a href="https://8533502-dev.github.io/worldline-deck/">▶ 电影风格示例</a> · <a href="https://8533502-dev.github.io/worldline-deck/editorial.html">▶ 刊物风格示例</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/8533502-dev/image-particle-fx"><img src="https://raw.githubusercontent.com/8533502-dev/image-particle-fx/main/.github/media/demo-dahlia.gif" alt="图片粒子特效"></a>
