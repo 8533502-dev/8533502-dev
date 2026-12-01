@@ -11,21 +11,21 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/8533502-dev/image-particle-fx"><img src="media/particle-v2.jpg" alt="image-particle-fx：图片粒子特效" width="100%"></a>
-<p><a href="https://8533502-dev.github.io/image-particle-fx/">▶ 在线体验</a> &nbsp; <img src="https://img.shields.io/github/stars/8533502-dev/image-particle-fx?style=flat-square&label=%E2%98%85&color=16171A&labelColor=16171A" alt="stars"></p>
+<p><a href="https://8533502-dev.github.io/image-particle-fx/">▶ 在线体验</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/8533502-dev/aningneo-workbench"><img src="media/workbench-v2.jpg" alt="aningneo-workbench：AI 自媒体工作台" width="100%"></a>
-<p><a href="https://github.com/8533502-dev/aningneo-workbench/releases/latest">⬇ 下载最新版</a> &nbsp; <img src="https://img.shields.io/github/stars/8533502-dev/aningneo-workbench?style=flat-square&label=%E2%98%85&color=3E5E47&labelColor=3E5E47" alt="stars"></p>
+<p><a href="https://github.com/8533502-dev/aningneo-workbench/releases/latest">⬇ 下载最新版</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/8533502-dev/worldline-deck"><img src="media/deck-v2.jpg" alt="worldline-deck：世界线路演 PPT" width="100%"></a>
-<p><a href="https://8533502-dev.github.io/worldline-deck/">▶ 在线看示例</a> &nbsp; <img src="https://img.shields.io/github/stars/8533502-dev/worldline-deck?style=flat-square&label=%E2%98%85&color=1A1A18&labelColor=1A1A18" alt="stars"></p>
+<p><a href="https://8533502-dev.github.io/worldline-deck/">▶ 在线看示例</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/8533502-dev/ANingNeo-skills"><img src="media/skills-v2.jpg" alt="ANingNeo-skills：能力包合集" width="100%"></a>
-<p><a href="https://github.com/8533502-dev/ANingNeo-skills/releases/latest">⬇ 下载最新版</a> &nbsp; <img src="https://img.shields.io/github/stars/8533502-dev/ANingNeo-skills?style=flat-square&label=%E2%98%85&color=A63A2C&labelColor=A63A2C" alt="stars"></p>
+<p><a href="https://github.com/8533502-dev/ANingNeo-skills/releases/latest">⬇ 下载最新版</a></p>
 </td>
 </tr>
 </table>
