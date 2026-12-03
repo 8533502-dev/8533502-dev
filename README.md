@@ -8,6 +8,7 @@
 <p align="center">
 <a href="https://github.com/8533502-dev/MacGlass/releases/latest"><b>⬇ 下载 MacGlass</b></a> &nbsp;·&nbsp;
 <a href="https://ghfast.top/https://github.com/8533502-dev/MacGlass/releases/latest/download/MacGlass-Setup.exe">国内加速下载</a> &nbsp;·&nbsp;
+<a href="https://1822978768.share.123pan.cn/123pan/M3dwjv-EcrU">123 云盘</a> &nbsp;·&nbsp;
 <a href="https://github.com/8533502-dev/MacGlass">看介绍和源码</a>
 </p>
 
